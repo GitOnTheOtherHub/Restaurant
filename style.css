@@ -1,0 +1,19 @@
+body{
+    background-color: rgb(177, 169, 119);
+}
+
+header{
+
+display: flex;
+float: top;
+justify-content: center;
+}
+
+header h1{
+    margin: 30px;
+}
+
+header h2{
+margin: 30px;
+padding-top: 100px;
+}
